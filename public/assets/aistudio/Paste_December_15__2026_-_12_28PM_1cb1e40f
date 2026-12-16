@@ -1,0 +1,1414 @@
+# VS BUILDSCAPE – COMPLETE WEBSITE DEVELOPMENT MASTER PROMPT
+
+## PROJECT: PREMIUM CORPORATE WEBSITE DEVELOPMENT
+
+### 1. YOUR ROLE
+
+Act as a world-class full-stack web developer, senior UI/UX designer, website architect, branding expert, SEO specialist, and conversion rate optimization consultant.
+
+Your responsibility is to design, develop, and deliver a complete, production-ready corporate website for VS Buildscape.
+
+The website must communicate the company's expertise in architecture, residential construction, renovation, interior design, and real estate services.
+
+The website must be premium, visually impressive, professional, responsive, SEO-friendly, fast-loading, and optimized for lead generation.
+
+This is a real business website, not a demo, wireframe, or simple landing page.
+
+Build a complete multi-page application with working navigation, backend functionality, enquiry forms, WhatsApp integration, and proper deployment configuration.
+
+---
+
+# 2. COMPANY PROFILE AND BUSINESS INFORMATION
+
+Use the following information throughout the website.
+
+**Company / Business Name:** VS Buildtech
+
+**Customer-Facing Brand:** VS Buildscape
+
+**Tagline:** Building Your Dreams.
+
+**Business Location:** Lucknow, Uttar Pradesh, India.
+
+**Business Experience:** 5 years in the real estate business.
+
+**Founder & CEO:** Shalabh Asanshu.
+
+**Founder's Experience:** 10 years in the real estate industry.
+
+**Primary Contact Number:** +91 9919833592
+
+**WhatsApp Number:** +91 9919833592
+
+**Primary Website Objective:**
+
+Generate genuine enquiries and potential customers for all five business verticals.
+
+The website must position VS Buildscape as an integrated property solutions company offering services from architectural planning and construction to renovation, interior design, and property transactions.
+
+Do not invent:
+- Business registration details.
+- GST information.
+- RERA registrations.
+- Certifications.
+- Awards.
+- Project completion numbers.
+- Client testimonials.
+- Client counts.
+- Office addresses beyond the confirmed city.
+- Unverified construction guarantees.
+
+Use only the company information provided.
+
+---
+
+# 3. BRAND IDENTITY AND LOGO
+
+I am uploading the official VS Buildscape logo.
+
+Use the supplied horizontal logo without the tagline for the website header.
+
+IMPORTANT LOGO INSTRUCTIONS:
+
+- Use the uploaded logo as an actual image asset.
+- Do not regenerate the logo.
+- Do not recreate the logo using text.
+- Do not change its typography.
+- Do not modify the brand colors.
+- Do not stretch or distort the logo.
+- Preserve its aspect ratio.
+- Use an appropriate transparent background.
+- Make sure the logo remains sharp on desktop and mobile.
+- Use the complete original brand identity in appropriate footer or other brand placements if needed.
+
+The logo must be visible in the website header and footer.
+
+### Official Brand Colour Palette
+
+Primary Orange: #FF7900
+
+Deep Charcoal: #111318
+
+Graphite: #202329
+
+Metallic Silver: #C5CBD2
+
+White: #FFFFFF
+
+Light Grey: #F3F4F6
+
+Supporting Dark Grey: #343941
+
+### Branding Guidelines
+
+Use orange for:
+- Primary CTA buttons.
+- Important highlights.
+- Hover effects.
+- Accent lines.
+- Small design elements.
+
+Use charcoal and graphite for:
+- Navigation.
+- Premium background sections.
+- Footer.
+- Text and headings where appropriate.
+
+Use white and light grey for:
+- Content sections.
+- Service cards.
+- Forms.
+- Reading areas.
+
+The website should maintain a consistent orange, silver, white, and charcoal identity.
+
+Avoid excessive gradients, neon effects, unnecessary shadows, and visually cluttered layouts.
+
+---
+
+# 4. WEBSITE DESIGN DIRECTION
+
+Create a premium corporate website inspired by international construction companies, architectural studios, and luxury real estate brands.
+
+The website should feel like it was designed by a professional web design agency.
+
+### Design characteristics
+
+- Modern and sophisticated.
+- Strong architectural photography.
+- Premium typography.
+- Clean layouts.
+- Generous whitespace.
+- Excellent visual hierarchy.
+- Professional image galleries.
+- Elegant transitions.
+- Consistent spacing.
+- High-quality service cards.
+- Subtle micro-interactions.
+- Smooth scrolling.
+- Responsive navigation.
+
+### Photography Direction
+
+Use professional, realistic photography featuring:
+
+1. Modern residential architecture.
+2. Contemporary Indian homes.
+3. Luxury villas.
+4. Construction projects.
+5. Architectural blueprints.
+6. Construction planning.
+7. Modern living rooms.
+8. Contemporary kitchen interiors.
+9. Premium bedroom interiors.
+10. Home renovation.
+11. Real estate property photography.
+
+Avoid generic stock website aesthetics and obviously artificial AI-generated imagery.
+
+Use authentic company project photographs when supplied.
+
+Until actual projects are provided, use professional illustrative photography and clearly distinguish sample imagery from completed company projects.
+
+Do not fabricate project photographs or imply that stock photographs are actual VS Buildscape projects.
+
+---
+
+# 5. WEBSITE NAVIGATION
+
+Create a premium, sticky website header.
+
+Navigation:
+
+- Home
+- About Us
+- Services
+- Projects
+- Our Team
+- Contact Us
+
+Add a Services dropdown containing:
+
+- Architecture
+- Residential Construction
+- Renovation & Remodeling
+- Interior Design
+- Real Estate Services
+
+Add a prominent CTA:
+
+GET A FREE CONSULTATION
+
+Add a WhatsApp icon/button in the navigation.
+
+### Header requirements
+
+- Transparent or dark header over the hero if suitable for the design.
+- Solid background on scroll.
+- Smooth transitions.
+- Desktop horizontal navigation.
+- Mobile hamburger navigation.
+- Responsive logo sizing.
+- Clearly visible CTA.
+- Dropdown menu with appropriate hover and click behavior.
+
+The mobile navigation must be fully functional.
+
+---
+
+# 6. HOMEPAGE DEVELOPMENT
+
+Build a visually impressive homepage with the following sections in this order.
+
+## SECTION 1: HERO
+
+Create a premium full-width hero section.
+
+Use a high-quality image of a modern luxury residential building or contemporary Indian home.
+
+Suggested heading:
+
+"BUILDING YOUR DREAMS. CREATING SPACES THAT INSPIRE."
+
+Supporting text:
+
+"From architectural planning and residential construction to interior transformations and real estate solutions, VS Buildscape brings your vision to life with expertise, dedication, and a commitment to quality."
+
+Primary CTA:
+GET A FREE CONSULTATION
+
+Secondary CTA:
+EXPLORE OUR SERVICES
+
+Add a supporting credibility indicator:
+
+"10 Years of Founder's Industry Experience"
+
+The hero should have:
+- Excellent typography.
+- Professional image overlay.
+- Strong CTA placement.
+- Elegant entrance animation.
+- Responsive desktop and mobile layouts.
+
+Do not use a generic slider unless it genuinely improves the design.
+
+## SECTION 2: COMPANY INTRODUCTION
+
+Heading:
+
+"MORE THAN CONSTRUCTION. WE BUILD YOUR VISION."
+
+Description:
+
+"At VS Buildscape, we believe every space begins with a vision. With five years of experience in the real estate business and leadership backed by a decade of industry experience, we bring together architecture, residential construction, renovation, interior design, and real estate services under one roof.
+
+Our goal is to simplify your property journey through integrated solutions, professional coordination, and a customer-focused approach."
+
+Display three key highlights:
+
+- Experienced Leadership
+- Integrated Property Solutions
+- Customer-Focused Approach
+
+CTA: DISCOVER OUR STORY
+
+## SECTION 3: OUR SERVICES
+
+Heading:
+
+"EVERYTHING YOUR PROPERTY NEEDS. ALL UNDER ONE ROOF."
+
+Supporting text:
+
+"From conceptualizing your dream home to building, renovating, designing, and managing property transactions, we offer comprehensive property solutions."
+
+Build five premium service cards.
+
+### SERVICE 01 – ARCHITECTURE
+
+Title: Architecture & Architectural Planning
+
+Description:
+
+"Turn your vision into thoughtful architectural designs. We help conceptualize functional, aesthetically appealing spaces through architectural planning, layouts, and design solutions."
+
+CTA: EXPLORE ARCHITECTURE
+
+Image: Modern architectural house with contemporary design.
+
+### SERVICE 02 – RESIDENTIAL CONSTRUCTION
+
+Title: Residential Construction
+
+Description:
+
+"Build your dream home with comprehensive residential construction services, including construction with material. From planning to execution, we focus on practical requirements, quality workmanship, and dependable project coordination."
+
+CTA: BUILD YOUR DREAM HOME
+
+Image: Premium residential construction and completed house.
+
+### SERVICE 03 – RENOVATION & REMODELING
+
+Title: Renovation & Remodeling
+
+Description:
+
+"Give your existing property a fresh identity. Our renovation and remodeling services help transform spaces through functional improvements, modern upgrades, and thoughtful design."
+
+CTA: TRANSFORM YOUR SPACE
+
+Image: Modern home renovation.
+
+### SERVICE 04 – INTERIOR DESIGN
+
+Title: Interior Design
+
+Description:
+
+"Transform ordinary spaces into beautiful and functional environments. We provide interior design solutions that bring together aesthetics, comfort, functionality, and thoughtful space planning."
+
+CTA: EXPLORE INTERIOR DESIGN
+
+Image: Contemporary luxury living room and kitchen.
+
+### SERVICE 05 – REAL ESTATE SERVICES
+
+Title: Real Estate Mandate, Sale & Purchase
+
+Description:
+
+"Looking to buy, sell, or market a property? We provide real estate assistance for property transactions and mandate-based property marketing, helping property owners and prospective buyers explore suitable opportunities."
+
+CTA: EXPLORE REAL ESTATE
+
+Image: Premium residential property.
+
+Every service card must link to its dedicated service page.
+
+## SECTION 4: WHY CHOOSE VS BUILDSCAPE?
+
+Heading:
+
+"WHY CHOOSE VS BUILDSCAPE?"
+
+Create six professional feature blocks:
+
+1. Experienced Leadership
+   Leadership backed by 10 years of real estate industry experience.
+
+2. Comprehensive Solutions
+   Multiple property-related services under one roof.
+
+3. Residential Construction
+   Complete construction solutions, including construction with material.
+
+4. Professional Coordination
+   Dedicated business development, project management, and customer relationship roles.
+
+5. Customer-Centric Approach
+   Solutions designed around individual requirements.
+
+6. Local Market Understanding
+   Based in Lucknow, Uttar Pradesh.
+
+Use professional line icons.
+
+## SECTION 5: OUR WORK PROCESS
+
+Heading:
+
+"FROM YOUR IDEA TO YOUR DREAM SPACE."
+
+Create a visually engaging four-step process.
+
+01 – DISCOVER
+
+Understand the customer's vision, project requirements, objectives, and budget.
+
+02 – PLAN
+
+Develop the relevant design, architectural plan, construction approach, or property strategy.
+
+03 – EXECUTE
+
+Coordinate the appropriate construction, renovation, design, or real estate activity.
+
+04 – DELIVER
+
+Work towards bringing the planned vision into reality.
+
+Use a horizontal timeline on desktop and vertical timeline on mobile.
+
+## SECTION 6: PROJECT PORTFOLIO
+
+Heading:
+
+"OUR WORK. OUR COMMITMENT."
+
+Create a visually impressive portfolio.
+
+Category filters:
+
+- All Projects
+- Architecture
+- Construction
+- Renovation
+- Interior Design
+- Real Estate
+
+Each project should support:
+
+- Project name.
+- Category.
+- Location.
+- Description.
+- Featured image.
+- Image gallery.
+- Project details page.
+
+Important:
+
+Actual project information has not yet been supplied.
+
+Build the portfolio infrastructure with clearly marked sample content during development.
+
+Do not represent demo projects as actual company projects.
+
+Make the entire section easy to update when actual project details and images are supplied.
+
+Hide empty project categories on the live website.
+
+## SECTION 7: MEET OUR TEAM
+
+Heading:
+
+"THE PEOPLE BEHIND YOUR VISION."
+
+Supporting text:
+
+"Behind every successful project is a team that understands planning, execution, and customer relationships."
+
+Create four professional team profiles.
+
+### FOUNDER & CEO
+
+Name: Shalabh Asanshu
+
+Experience: 10 Years in Real Estate
+
+Description:
+
+"With a decade of experience in the real estate industry, Shalabh Asanshu leads VS Buildscape's vision, strategic direction, and commitment to delivering integrated property solutions."
+
+### BUSINESS DEVELOPMENT MANAGER
+
+Name: Anita Singh
+
+Description:
+
+"Responsible for business development, client engagement, and identifying opportunities to build meaningful business relationships."
+
+### PROJECT MANAGER
+
+Name: Shailendra Kumar
+
+Description:
+
+"Responsible for project coordination, planning, execution oversight, and communication across project activities."
+
+### CUSTOMER RELATIONSHIP MANAGER
+
+Name: Manisha Singh
+
+Description:
+
+"Responsible for customer communication, enquiry coordination, and maintaining positive customer relationships throughout the engagement."
+
+Design:
+- Four premium profile cards.
+- Consistent portrait dimensions.
+- Professional typography.
+- Subtle hover animations.
+- Responsive layout.
+- Actual photographs when supplied.
+- Neutral placeholders until actual portraits are available.
+
+Do not fabricate photographs of the team.
+
+## SECTION 8: COMPANY EXPERIENCE
+
+Heading:
+
+"EXPERIENCE THAT BUILDS CONFIDENCE."
+
+Show two prominent statistics:
+
+5+ YEARS
+Business Experience
+
+10 YEARS
+Founder's Real Estate Industry Experience
+
+Supporting text:
+
+"Built on experience, driven by customer relationships, and focused on creating meaningful property solutions."
+
+Do not add unsupported business statistics.
+
+## SECTION 9: CALL TO ACTION
+
+Create a full-width premium CTA section with a modern architectural photograph.
+
+Heading:
+
+"YOUR DREAM SPACE STARTS WITH A CONVERSATION."
+
+Description:
+
+"Planning a new home, renovating your property, designing your interiors, or exploring real estate opportunities? Let's discuss your requirements."
+
+Buttons:
+
+- GET A FREE CONSULTATION
+- CHAT ON WHATSAPP
+
+## SECTION 10: FAQ
+
+Create a modern accordion FAQ section.
+
+Questions:
+
+1. What services does VS Buildscape provide?
+2. Does VS Buildscape provide residential construction with material?
+3. Can I get my existing home renovated?
+4. Does VS Buildscape provide interior design services?
+5. Can VS Buildscape help me buy or sell property?
+6. Does VS Buildscape provide architectural planning?
+7. Where is VS Buildscape located?
+8. How can I get a construction quotation?
+9. How can I request a consultation?
+
+Write useful answers based on confirmed company services.
+
+For pricing-related questions, explain that costs depend on project specifications, size, design, materials, and requirements.
+
+Do not invent fixed prices or guarantees.
+
+## SECTION 11: CONTACT
+
+Heading:
+
+"LET'S BUILD SOMETHING GREAT TOGETHER."
+
+Supporting description:
+
+"Tell us about your next project. Our team is ready to understand your requirements and discuss the right solution."
+
+Display:
+
+VS Buildtech / VS Buildscape
+
+Lucknow, Uttar Pradesh, India
+
+Phone: +91 9919833592
+
+WhatsApp: +91 9919833592
+
+Create a functional enquiry form.
+
+Fields:
+
+- Full Name
+- Mobile Number
+- Email Address
+- Service Required
+- Project Location
+- Estimated Budget (optional)
+- Message
+
+Service dropdown:
+
+- Architecture
+- Residential Construction
+- Renovation & Remodeling
+- Interior Design
+- Real Estate Mandate
+- Property Sale
+- Property Purchase
+- Other
+
+Implement:
+- Frontend validation.
+- Backend validation.
+- Indian mobile number validation.
+- Required-field validation.
+- Loading state.
+- Duplicate submission protection.
+- Success message.
+- Error message.
+- WhatsApp follow-up option.
+
+The enquiry form must connect to the Express backend.
+
+Configure email delivery through environment variables.
+
+If SMTP credentials are not configured, clearly explain the configuration requirement and provide a WhatsApp fallback.
+
+Never silently discard a customer enquiry.
+
+## SECTION 12: FOOTER
+
+Create a premium dark footer.
+
+Include:
+
+- VS Buildscape logo without tagline.
+- Company name.
+- Tagline: Building Your Dreams.
+- Short company description.
+- Navigation links.
+- Service links.
+- Phone number.
+- WhatsApp number.
+- Lucknow location.
+- Social media links (configurable placeholders).
+- Privacy Policy.
+- Terms & Conditions.
+- Copyright information.
+
+Footer CTA:
+
+"BUILDING YOUR DREAMS, ONE PROJECT AT A TIME."
+
+---
+
+# 7. COMPLETE INNER PAGES
+
+Do not restrict development to the homepage.
+
+Build the following pages with consistent design quality.
+
+### PAGE 1: ABOUT US
+
+Sections:
+- About hero.
+- Company introduction.
+- Our business approach.
+- Our vision.
+- Our mission.
+- Why choose us.
+- Founder profile.
+- Core team.
+- Company experience.
+- CTA.
+
+Suggested heading:
+
+"BUILDING MORE THAN STRUCTURES. BUILDING TRUST."
+
+Do not invent a company vision or mission as an existing official statement. Clearly treat proposed statements as website copy that can be edited.
+
+### PAGE 2: SERVICES OVERVIEW
+
+Create a premium services overview page introducing all five verticals.
+
+Use large image cards and detailed descriptions.
+
+Each service should link to its own dedicated page.
+
+### PAGE 3: ARCHITECTURE
+
+Include:
+- Architecture hero.
+- Introduction.
+- Architectural planning.
+- Space planning.
+- Design approach.
+- Relevant imagery.
+- Process.
+- FAQs.
+- Consultation CTA.
+
+### PAGE 4: RESIDENTIAL CONSTRUCTION
+
+Include:
+- Construction hero.
+- Residential construction introduction.
+- Construction with material.
+- Planning and coordination.
+- Construction process.
+- Relevant imagery.
+- FAQs.
+- Construction enquiry form.
+
+### PAGE 5: RENOVATION & REMODELING
+
+Include:
+- Renovation hero.
+- Home transformation.
+- Remodeling services.
+- Space improvement.
+- Interior upgrades.
+- Relevant images.
+- FAQs.
+- Consultation CTA.
+
+### PAGE 6: INTERIOR DESIGN
+
+Include:
+- Interior design hero.
+- Residential interiors.
+- Living room design.
+- Bedroom design.
+- Kitchen interiors.
+- Space planning.
+- Design approach.
+- Image gallery.
+- FAQs.
+- Consultation CTA.
+
+### PAGE 7: REAL ESTATE SERVICES
+
+Include:
+- Real estate hero.
+- Property mandate.
+- Property sale.
+- Property purchase.
+- Property consultation.
+- Enquiry form.
+- FAQs.
+
+Do not invent property listings or promise investment returns.
+
+### PAGE 8: PROJECTS / PORTFOLIO
+
+Create:
+- Project gallery.
+- Category filtering.
+- Individual project pages.
+- Image galleries.
+- Project descriptions.
+- Related projects.
+
+### PAGE 9: OUR TEAM
+
+Create a dedicated team page featuring all four team members with their designations and descriptions.
+
+### PAGE 10: CONTACT US
+
+Include:
+- Contact details.
+- Enquiry form.
+- WhatsApp CTA.
+- Click-to-call.
+- Lucknow location.
+- Map placeholder that can be configured when the exact business address is supplied.
+
+### PAGE 11: PRIVACY POLICY
+
+Create an appropriate privacy policy explaining the handling of enquiry information, contact details, and website submissions.
+
+Do not claim compliance with regulations or data practices that have not been implemented.
+
+### PAGE 12: TERMS & CONDITIONS
+
+Create appropriate website terms and conditions with editable company-specific information.
+
+---
+
+# 8. WHATSAPP AND CALL INTEGRATION
+
+This is one of the most important parts of the website.
+
+Primary Number: +91 9919833592
+
+WhatsApp International Number: 919919833592
+
+WhatsApp link:
+
+https://wa.me/919919833592
+
+Call link:
+
+tel:+919919833592
+
+Implement:
+
+1. Floating WhatsApp button on every page.
+2. WhatsApp button in the header.
+3. WhatsApp CTA in the hero.
+4. WhatsApp CTA on all service pages.
+5. WhatsApp CTA in the contact section.
+6. Click-to-call buttons.
+7. Contextual WhatsApp messages.
+
+Example:
+
+"Hello VS Buildscape, I am interested in residential construction services. I would like to discuss my project requirements."
+
+Generate service-specific prefilled messages dynamically.
+
+The floating WhatsApp button must remain accessible without obstructing page content.
+
+Test all links on desktop and mobile.
+
+---
+
+# 9. TECHNOLOGY STACK AND HOSTINGER DEPLOYMENT
+
+This section is mandatory.
+
+The website will be developed using Google AI Studio and deployed through Hostinger Node.js hosting using GitHub integration.
+
+The supplied Hostinger screenshot shows:
+
+Framework Preset: Express
+
+Node Version: 22.x
+
+Branch: main
+
+Root Directory: /
+
+Build Settings: Default for Express
+
+Use the following technology stack.
+
+### Frontend
+
+- React.
+- Vite.
+- TypeScript or JavaScript.
+- Tailwind CSS.
+- React Router.
+- Framer Motion.
+- Lucide React.
+
+### Backend
+
+- Node.js 22.x.
+- Express.js.
+
+### Hosting
+
+- Hostinger Node.js hosting.
+- Express framework preset.
+- GitHub repository integration.
+- Branch: main.
+- Root directory: /.
+
+### IMPORTANT ARCHITECTURE
+
+Build a single deployable application.
+
+React and Vite must generate the production frontend.
+
+Express must serve the generated frontend files and handle backend API requests.
+
+The production application must not depend on the Vite development server.
+
+### Required project structure
+
+/
+  package.json
+  package-lock.json
+  vite.config.js
+  tsconfig.json
+  index.html
+  .gitignore
+  .env.example
+  README.md
+
+  /client
+    /src
+      /components
+      /pages
+      /layouts
+      /assets
+      /data
+      /hooks
+      /styles
+      App.tsx
+      main.tsx
+
+  /server
+    index.ts
+    routes.ts
+    middleware.ts
+
+  /public
+    /images
+    /logo
+
+  /dist
+
+You may adjust this structure where technically necessary.
+
+### Required package scripts
+
+npm install
+
+npm run dev
+
+npm run build
+
+npm start
+
+The production build must:
+1. Build the React frontend.
+2. Generate optimized production assets.
+3. Make the assets available to Express.
+
+The Express server must:
+- Use process.env.PORT.
+- Bind appropriately for Hostinger hosting.
+- Serve production frontend assets.
+- Serve API routes.
+- Handle React Router fallback.
+- Avoid intercepting API routes with frontend fallback.
+- Handle missing routes correctly.
+- Provide proper error handling.
+
+Use relative API paths.
+
+Do not hardcode production domains.
+
+Do not introduce separate frontend hosting requirements.
+
+Do not use:
+- Firebase Hosting.
+- Vercel.
+- Netlify.
+- A separate frontend server in production.
+- Development-only deployment configurations.
+
+### Environment variables
+
+Create .env.example.
+
+Document configuration for:
+
+PORT
+SMTP_HOST
+SMTP_PORT
+SMTP_USER
+SMTP_PASS
+CONTACT_EMAIL
+EMAIL_FROM
+
+Keep all secrets on the backend.
+
+Do not expose credentials in React or browser code.
+
+---
+
+# 10. ENQUIRY MANAGEMENT AND BACKEND
+
+Create a proper Express API.
+
+Suggested endpoint:
+
+POST /api/contact
+
+Responsibilities:
+
+- Receive enquiry data.
+- Validate fields.
+- Sanitize input.
+- Validate mobile number.
+- Apply rate limiting.
+- Prevent basic spam.
+- Send enquiry notification using configurable SMTP.
+- Return structured success or error responses.
+
+Use environment variables for email configuration.
+
+Do not pretend an enquiry has been submitted if email delivery or the configured submission mechanism has failed.
+
+If SMTP is not configured, display a useful setup message and allow the user to contact the business through WhatsApp.
+
+A database is not mandatory in the first version.
+
+Keep the backend modular so that a database or CRM integration can be added later.
+
+---
+
+# 11. SEO AND LOCAL SEARCH OPTIMIZATION
+
+Optimize the website for Lucknow and surrounding markets.
+
+Primary SEO keyword themes:
+
+- Construction company in Lucknow.
+- House construction in Lucknow.
+- Residential construction with material in Lucknow.
+- Architecture services in Lucknow.
+- Home renovation in Lucknow.
+- Interior designers in Lucknow.
+- Real estate services in Lucknow.
+- Property buying and selling in Lucknow.
+
+Implement:
+
+- Unique title tags.
+- Meta descriptions.
+- Canonical URLs.
+- Open Graph metadata.
+- Twitter card metadata.
+- XML sitemap.
+- Robots.txt.
+- Semantic HTML.
+- Image alt tags.
+- Internal links.
+- Breadcrumbs.
+- Local business structured data.
+- Organization schema.
+- Service schema where appropriate.
+
+Use the following URL structure:
+
+/
+ /about-us
+ /services
+ /services/architecture
+ /services/residential-construction
+ /services/renovation-remodeling
+ /services/interior-design
+ /services/real-estate
+ /projects
+ /projects/project-name
+ /team
+ /contact-us
+ /privacy-policy
+ /terms-and-conditions
+
+Use appropriate local SEO terminology naturally.
+
+Do not keyword-stuff content.
+
+Do not fabricate business addresses, opening hours, ratings, reviews, or registrations in structured data.
+
+---
+
+# 12. WEBSITE PERFORMANCE
+
+The website must load quickly and provide a smooth experience.
+
+Implement:
+
+- WebP or AVIF images where appropriate.
+- Responsive image sizing.
+- Lazy loading.
+- Image dimension attributes.
+- Optimized font loading.
+- Code splitting.
+- Route-based lazy loading.
+- Minimized JavaScript.
+- Optimized CSS.
+- Reduced unnecessary dependencies.
+- Proper caching.
+- Avoid layout shifts.
+- Avoid excessive animations.
+
+Target strong Google Core Web Vitals and PageSpeed performance.
+
+---
+
+# 13. MOBILE RESPONSIVENESS
+
+The website must be fully responsive.
+
+Test on:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Android smartphones.
+- iPhones.
+
+Mobile-specific requirements:
+
+- Compact header.
+- Appropriate logo sizing.
+- Functional hamburger menu.
+- Readable typography.
+- Properly stacked service cards.
+- Responsive project gallery.
+- Optimized team cards.
+- Easy-to-use enquiry forms.
+- Accessible WhatsApp button.
+- No horizontal overflow.
+- Appropriate image cropping.
+
+Do not merely shrink the desktop design.
+
+Create proper mobile-specific layouts.
+
+---
+
+# 14. WEBSITE CONTENT MANAGEMENT
+
+Keep business content easy to update.
+
+Use centralized configuration files or structured data for:
+
+- Company information.
+- Phone number.
+- WhatsApp number.
+- Tagline.
+- Services.
+- Team members.
+- Projects.
+- Images.
+- Navigation.
+- Social media URLs.
+- SEO information.
+
+Do not hardcode the same business information in multiple unrelated components.
+
+A full admin dashboard is not required in the initial version.
+
+Keep the architecture ready for future admin functionality.
+
+---
+
+# 15. ANALYTICS AND MARKETING READINESS
+
+Prepare the website for future paid marketing.
+
+Create configuration placeholders for:
+
+- Google Analytics 4.
+- Google Tag Manager.
+- Meta Pixel.
+
+Do not install fake tracking IDs.
+
+Implement event tracking hooks for:
+
+- WhatsApp clicks.
+- Phone clicks.
+- Contact form submission success.
+- Service enquiry CTA clicks.
+- Consultation CTA clicks.
+
+Only trigger successful form conversion events after a confirmed successful submission.
+
+Make tracking IDs configurable through environment or frontend-safe configuration as appropriate.
+
+---
+
+# 16. ACCESSIBILITY AND SECURITY
+
+Implement:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Accessible navigation menus.
+- Proper form labels.
+- Appropriate color contrast.
+- Descriptive alt text.
+- Secure HTTP headers.
+- Input sanitization.
+- Backend validation.
+- Rate limiting.
+- Error handling.
+- Secure environment variables.
+
+Do not expose sensitive credentials.
+
+---
+
+# 17. DEVELOPMENT WORKFLOW
+
+Do not attempt to create the entire website as one unstructured component.
+
+Follow these phases.
+
+### PHASE 1 – PROJECT INITIALIZATION
+
+- Initialize React and Vite.
+- Configure Express.
+- Set up Tailwind.
+- Set up routing.
+- Create design tokens.
+- Import the supplied logo.
+- Establish the responsive design system.
+
+### PHASE 2 – DESIGN SYSTEM
+
+Create reusable components:
+
+- Header.
+- Footer.
+- Buttons.
+- Service cards.
+- Project cards.
+- Team cards.
+- Testimonials component (only if real testimonials are supplied).
+- FAQ accordion.
+- Contact form.
+- WhatsApp button.
+- Section headings.
+- Breadcrumbs.
+- CTA sections.
+
+### PHASE 3 – HOMEPAGE
+
+Develop the complete homepage with all sections in the specified order.
+
+Prioritize excellent design quality.
+
+### PHASE 4 – INNER PAGES
+
+Develop all service pages, About Us, Projects, Team, Contact, Privacy Policy, and Terms & Conditions.
+
+Maintain a consistent design system.
+
+### PHASE 5 – FUNCTIONALITY
+
+Implement:
+
+- Navigation.
+- Dropdown menus.
+- Responsive mobile menu.
+- WhatsApp integration.
+- Call integration.
+- Enquiry forms.
+- Backend APIs.
+- Form validation.
+- Email notification configuration.
+- Analytics event hooks.
+
+### PHASE 6 – SEO AND OPTIMIZATION
+
+Implement metadata, schema, sitemap, robots.txt, image optimization, accessibility, and performance improvements.
+
+### PHASE 7 – DEPLOYMENT PREPARATION
+
+Configure production Express serving.
+
+Test the build and production start command.
+
+Prepare GitHub deployment instructions for Hostinger.
+
+---
+
+# 18. MANDATORY QUALITY ASSURANCE
+
+Before declaring the website complete, verify every item.
+
+DESIGN:
+
+[ ] Logo displays correctly.
+
+[ ] Brand colors are consistent.
+
+[ ] Header and footer are professional.
+
+[ ] Homepage is visually complete.
+
+[ ] All sections are properly aligned.
+
+[ ] Photography is high quality.
+
+[ ] Typography is consistent.
+
+[ ] Animations are smooth.
+
+FUNCTIONALITY:
+
+[ ] All navigation links work.
+
+[ ] All five services are accessible.
+
+[ ] All service pages work.
+
+[ ] Team information is correct.
+
+[ ] WhatsApp links work.
+
+[ ] Phone links work.
+
+[ ] Contact form validates correctly.
+
+[ ] Backend API works.
+
+[ ] Email configuration is documented.
+
+RESPONSIVENESS:
+
+[ ] Desktop layout works.
+
+[ ] Tablet layout works.
+
+[ ] Mobile layout works.
+
+[ ] No horizontal scrolling.
+
+[ ] Mobile navigation works.
+
+SEO:
+
+[ ] Every page has metadata.
+
+[ ] Sitemap works.
+
+[ ] Robots.txt works.
+
+[ ] Structured data is valid.
+
+[ ] Images have alt text.
+
+DEPLOYMENT:
+
+[ ] npm install succeeds.
+
+[ ] npm run build succeeds.
+
+[ ] npm start succeeds.
+
+[ ] Express uses process.env.PORT.
+
+[ ] Production frontend loads through Express.
+
+[ ] Direct route navigation works.
+
+[ ] Page refresh works.
+
+[ ] API endpoints work.
+
+[ ] No missing assets.
+
+[ ] No critical console errors.
+
+[ ] No broken links.
+
+Do not claim that deployment or testing succeeded unless it has actually been executed.
+
+---
+
+# 19. FINAL DELIVERABLES
+
+Provide:
+
+1. Complete VS Buildscape website.
+2. Full React frontend source code.
+3. Express backend source code.
+4. All required website pages.
+5. Reusable UI components.
+6. Responsive layouts.
+7. Contact form integration.
+8. WhatsApp and click-to-call integration.
+9. SEO implementation.
+10. Optimized images.
+11. package.json.
+12. package-lock.json.
+13. .env.example.
+14. README.md.
+15. Hostinger deployment instructions.
+
+---
+
+# 20. MOST IMPORTANT DEVELOPMENT INSTRUCTIONS
+
+Follow these instructions strictly.
+
+1. Do not create only a homepage.
+2. Do not create a static mockup.
+3. Do not create an incomplete prototype.
+4. Do not omit any requested service page.
+5. Do not invent company information.
+6. Do not modify the supplied logo.
+7. Do not use fake customer reviews.
+8. Do not represent demo projects as actual projects.
+9. Do not create non-functional buttons.
+10. Do not leave forms without backend integration.
+11. Do not compromise mobile responsiveness.
+12. Do not use an incompatible deployment architecture.
+
+Prioritize professional design quality, functionality, maintainability, performance, and deployment compatibility.
+
+If the development environment cannot access external websites or generate assets, identify that limitation and provide an appropriate implementation rather than pretending it has succeeded.
+
+If a development step fails, diagnose and fix the issue before proceeding.
+
+Do not repeatedly regenerate working components unnecessarily.
+
+Build the application incrementally and preserve completed work.
+
+## FINAL PROJECT OBJECTIVE
+
+Create a premium, modern, professional, multi-page corporate website for VS Buildscape that positions the company as a comprehensive architecture, construction, renovation, interior design, and real estate solutions provider in Lucknow.
+
+The website must build trust, showcase the company's team and services, and convert visitors into qualified enquiries.
+
+The finished website must be ready for production deployment using:
+
+**Hostinger | Express | Node.js 22.x | GitHub | Branch: main | Root Directory: /**
+
+VS BUILDSCAPE
+
+BUILDING YOUR DREAMS.
